@@ -1,7 +1,7 @@
 // Copyright © 2026 rida-hdj <https://github.com/rida-hdj>
 
-use std::process::Command;
 use crate::print_status;
+use std::process::Command;
 
 // update repos
 pub fn repos() {
